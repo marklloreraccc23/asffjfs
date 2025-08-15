@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link rel="icon" type="image/x-icon" href="img/neuro.jpg">
+    <link rel="stylesheet" href="homepage.css">
+    <title>NEUROLINKED</title>
+</head>
+<body>  
+
+
+<div class="header-container">
+    <div class="h1">
+        <h1>"STAY ORGANIZED <br> AND STAY AHEAD <br> WHILST KEEPING IT MINIMALIST."</h1>
+        <div class="img"> 
+            <img src="img/neuro.jpg" class="neuro">
+        </div>
+    </div>
+</div>
+
+
+        <div class="button-container">
+            <button class="enter-button" onclick="openAgreement()">Log In</button>
+        </div>
+
+        <!-- login container -->
+        <div class="login-container" id="logincont">
+            <div class="agreement-text">
+            <h2 style="text-align: center; font-family: Arial, sans-serif;">NEUROLINKED LOGIN</h2>
+    <form>
+        <label for="username" style="font-weight: bold; font-family: Arial;">Username:</label>
+        <input type="text" id="username" name="username" style="width: 100%; padding: 10px; margin: 8px 0 20px 0; border-radius: 6px; border: 1px solid #ccc;" required>
+
+        <label for="password" style="font-weight: bold; font-family: Arial;">Password:</label>
+        <input type="password" id="password" name="password" style="width: 100%; padding: 10px; margin: 8px 0 20px 0; border-radius: 6px; border: 1px solid #ccc;" required>
+
+        <a href="website.html" style="display: block; text-align: center; text-decoration: none; width: 100%; padding: 12px; background-color: #0077cc; color: white; border-radius: 6px; font-size: 16px; font-weight: bold; cursor: pointer;">
+    Log In
+</a>
+
+    </form>
+
+<div class = "discard-button">
+    <button class = "button" onclick="closeAgreement()">Discard</button>
+       </div>
+    </div>
+</div>
+
+    <script>
+        function openAgreement() {
+            document.getElementById("logincont").classList.add("open");
+        }
+
+        function closeAgreement() {
+            document.getElementById("logincont").classList.remove("open");
+        }
+    </script>
+</body>
+</html>

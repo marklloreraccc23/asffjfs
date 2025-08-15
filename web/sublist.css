@@ -1,0 +1,183 @@
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(to right,#c5c6c7, #4a4646);
+        }
+
+        @font-face {
+        font-family: "Mokoto Glitch 1";
+        src: url("font/Mokoto\ Demo.ttf") format("truetype");
+         }
+
+        .student-profile {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            padding-left: 20px;
+            border-left: 1px solid #ccc;
+            font-family: Arial, sans-serif;
+            font-size: 14px;
+            color: #333;
+        }
+
+        .student-name {
+            color: black;
+            font-weight: bold;
+        }
+
+        .student-number{
+            font-size: 13px;
+            font-weight: bold;
+            color: black;
+        }
+        .h1 {
+           font-family: "Mokoto Glitch 1", sans-serif;
+            font-size: 50px;
+            color: black;
+            text-align: center;
+        }
+
+        .top-bar {
+            display: flex;
+            align-items: center;
+            padding: 10px 40px;
+            gap: 20px;
+        }
+
+        .neuro {
+            width: 80px;
+            height: auto;
+            border-radius: 12px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            cursor: pointer;
+        }
+
+        .logo-and-menu {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+        
+        .site-title {
+            font-family: "Mokoto Glitch 1", sans-serif;
+            font-size: 40px;
+            font-weight: bold;
+            color: #595959;
+            cursor: pointer;
+
+        }
+         .site-title:hover {
+        color: #000000;
+
+        }
+
+        .header-container {
+            display: flex;
+            gap: 50px;
+            background-color: transparent;
+            padding: 10px 10px;
+        }
+
+        .menu-item {
+            font-size: 25px;
+            font-weight: bold;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+            text-transform: uppercase;
+            color: #4a4646;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .menu-item:hover {
+            color: #000000;
+        }
+
+       .dropdown-row {
+        display: flex;
+        justify-content: flex-start;
+        gap: 30px;                 /* spacing between year and semester */
+        margin-top: 25px;
+        margin-left: 425px;       /* adjust right position */
+        }
+
+        .prog details {
+        margin: 0 0 0 250px;
+        text-align: center;
+        display: inline-block;
+        width: 200px;
+        border-radius: 10px;
+        padding: 5px;
+        background-color: #e0e0e0;
+        cursor: pointer;
+            }
+
+        .prog summary {
+        background-color: #e0e0e0;
+        font-size: 14px;
+        list-style: none; /* removes the default triangle */
+        }
+
+        .prog ul {
+        margin: 10px 0 0;
+        padding: 0;
+        list-style: none;
+        border-top: 1px solid #e0e0e0;
+        }
+
+        .prog li {
+        font-size: 14px;
+        padding: 8px;
+        border-bottom: 1px solid #ddd;
+        cursor: pointer;
+        }
+
+        .prog li:hover {
+        background-color: #c8edfd;
+        }
+
+         table, td, th {
+         border: 1px solid black;
+       }
+
+        table {
+        border-collapse: collapse;
+        width: 50%;
+        margin-top: 25px;
+        justify-content: space-between;
+        }
+
+        th {
+         height: 50px;
+       }
+       td {
+        margin: fixed;
+        text-transform: uppercase;
+        text-align: center;
+        height: 30px;
+        cursor: pointer;
+        color: black;
+       }    
+       .table-grid {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 40px; /* spacing between tables */
+        margin-top: 30px;
+    }
+
+    .table-grid table {
+        width: 500px; /* adjust table width here */
+    }
+
+    .table-heading td {
+    text-align: center;
+    font-weight: bold;
+    font-size: 18px;
+    color: black;
+    background-color: transparent;
+    padding: 5px;
+    text-transform: uppercase;
+}
+
+
